@@ -304,7 +304,8 @@ private fun Overlays(vm: MainViewModel, nav: Navigator, overlay: Overlay?, set: 
     val playlists by vm.playlists.collectAsStateWithLifecycle()
     val sleep by vm.sleep.collectAsStateWithLifecycle()
     val settings by vm.settings.collectAsStateWithLifecycle()
-    val eq by vm.eqInfo.collectAsStateWithLifecycle()
+    val eqState by vm.eqInfo.collectAsStateWithLifecycle()
+    val eq = eqState ?: com.m7mdov.music.playback.EqInfo(supported = false)
     val c = LocalColors.current
     val t = LocalType.current
 
