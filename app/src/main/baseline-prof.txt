@@ -1,0 +1,2 @@
+HSPLcom/m7mdov/music/**->**(**)**
+Lcom/m7mdov/music/**;

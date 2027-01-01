@@ -1,0 +1,6 @@
+-dontwarn com.google.errorprone.annotations.**
+-dontwarn com.google.j2objc.annotations.**
+-dontwarn org.checkerframework.**
+-dontwarn javax.annotation.**
+-dontwarn sun.misc.**
+-dontwarn afu.org.checkerframework.**
