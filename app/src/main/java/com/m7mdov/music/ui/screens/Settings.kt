@@ -99,7 +99,7 @@ fun SettingsScreen(vm: MainViewModel, nav: Navigator, onOpenEqualizer: () -> Uni
         // 2. Audio
         item(key = "g2") {
             Group(stringResource(R.string.set_audio)) {
-                LinkRow(stringResource(R.string.equalizer), if (s.eqEnabled) stringResource(R.string.on) else stringResource(R.string.off), onOpenEqualizer)
+                LinkRow(stringResource(R.string.equalizer), if (s.eqEnabled) stringResource(R.string.on) else stringResource(R.string.off), onClick = onOpenEqualizer)
             }
         }
         // 3. Lyrics
